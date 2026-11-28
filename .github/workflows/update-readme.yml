@@ -1,17 +1,24 @@
-# name: Update README
+name: Update profile cards
 
-# on:
-#   schedule:
-#     - cron: '0 0 * * *'
-#   workflow_dispatch:
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
 
-# jobs:
-#   build:
-#     runs-on: ubuntu-latest
-#     name: GitHub - Activity - Readme
-  
-#     steps:
-#       - uses: actions/checkout@v2
-#       - uses: jamesgeorge007/github-activity-readme@v0.3.6
-#         env:
-#           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/gen_cards.py "${{ github.repository_owner }}"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/*.svg
+          git diff --cached --quiet || (git commit -m "chore: refresh profile cards" && git push)

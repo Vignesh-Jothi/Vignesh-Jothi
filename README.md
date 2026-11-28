@@ -1,99 +1,88 @@
-<!-- CDN -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" crossorigin="anonymous" />
-
-<!-- Profile view -->
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=vignesh-jothi&label=Profile%20views&color=0e75b6&style=flat" alt="vignesh-jothi" /> </p>
-<h1 align="center">Hi 👋, I'm Vignesh</h1>
-
-
-Backend Engineer focused on building reliable, scalable systems using Laravel 11, PHP, and MySQL.
-
-Currently working on production-grade backend systems in the travel-tech domain, handling complex business workflows.
-
-## 🚀 Current Direction
-
-I’m focused on:
-- Designing scalable backend architectures
-- Improving system reliability and performance
-- Strengthening testing and automation practices
-- Moving toward senior-level system ownership
-
----
-<br/>
-
-<!-- Trophys -->
-<a href="https://github-readme-activity-graph.vercel.app/graph?username=Vignesh-Jothi&bg_color=0000000&color=0579C3&line=0579C3&point=417E87&area_color=006AFF&area=true&hide_border=true" target="_blank">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vignesh-Jothi&bg_color=0000000&color=0579C3&line=0579C3&point=417E87&area_color=006AFF&area=true&hide_border=true" />
-</a>
-<!-- <p align="left"> 
-    <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=vignesh-jothi" alt="vignesh-jothi" /></a> 
-</p>  -->
-
-- 📫 How to reach me: **[vigneshjothishwaran@gmail.com](mailto:vigneshjothishwaran@gmail.com)**
-- ⚡ Fun fact: **Everything we seek already exists in our world; we just want to Re-Search it.**
-
-
-
-<!-- <h3 align="left">Languages and Tools:</h3>
-<p align="left" class="icon-container">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="40" height="40"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codeigniter/codeigniter-plain-wordmark.svg" width="40" height="40"/>
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-    <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/markdown/markdown-original.svg" width="40" height="40"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original-wordmark.svg" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-</p> -->
-
----
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<span>If you're building backend systems that require thoughtful architecture and operational reliability, I’m open to meaningful collaboration.</span> <br/>
-    <a href="https://vignesh-jothi.github.io/LinkTree/" target="_blank">
-        <i class="fa fa-link" aria-hidden="true"></i> LinkTree &nbsp;
-    </a> |
-    <a href="https://www.linkedin.com/in/vignesh-jothi/" target="_blank">
-        <i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn &nbsp;
-    </a> |
-    <a href="https://www.instagram.com/vigneshjothishwarn/?hl=en" target="_blank">
-        <i class="fab fa-instagram" aria-hidden="true"></i> Instagram &nbsp;
-    </a> |
-    <a href="https://twitter.com/_vigneshjothi" target="_blank">
-        <i class="fab fa-twitter" aria-hidden="true"></i> Twitter
-    </a>
+<p align="center">
+  <img src="./assets/anime-banner.svg" width="100%" alt="Vignesh J — AI Engineer, LLM Agents and Backend Systems" />
 </p>
 
+<p align="center">Hi 👋, I'm Vignesh, an AI Developer at Agrya Finlabs · Chennai, India</p>
+
+<p align="center">
+  <a href="https://vignesh-jothi.github.io/portfolio-nxt/"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://vignesh-jothi.github.io/portfolio-nxt/resume/"><img src="https://img.shields.io/badge/Resume-555555?style=flat&logo=readthedocs&logoColor=white" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/vignesh-jothi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/_vigneshjothi"><img src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white" alt="X (Twitter)" /></a>
+  <a href="https://vignesh-jothi.github.io/LinkTree/"><img src="https://img.shields.io/badge/LinkTree-43E55E?style=flat&logo=linktree&logoColor=white" alt="LinkTree" /></a>
+  <a href="mailto:vigneshjothishwaran@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=vignesh-jothi&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 
 ---
 
+## About me
 
+I have 3 years of experience building **LLM agents and the production backends they run on**.
 
-<!-- Most Used Languages Top Language Card -->
-<!-- <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=vignesh-jothi&show_icons=true&theme=midnight-purple&locale=en&layout=compact" alt="vignesh-jothi" /></p> -->
+At PickYourTrail I built AI voice and chat agents with the **OpenAI API and Model Context Protocol (MCP)**. They ran on **Laravel, PHP, MySQL and Redis** services that served **400+ daily active users** across the CX, Finance, Sales, Product and Visa teams.
 
+## Journey
 
-<!-- GitHub Stats -->
-<!-- <a href="https://github-contributor-stats.vercel.app/api?username=vignesh-jothi&title_color=006AFF&text_color=417E87&icon_color=0579C3&bg_color=ffffff00&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=true" target="_blank">
-  <img src="https://github-contributor-stats.vercel.app/api?username=vignesh-jothi&title_color=006AFF&text_color=417E87&icon_color=0579C3&bg_color=ffffff00&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=true" />
-</a> -->
+<p align="center">
+  <img src="./assets/journey.svg" alt="Journey: B.Sc. Computer Science at Dr. Ambedkar Government Arts College (2020–2023), Associate Developer at True Tracking (Oct 2023–Sep 2024), SDE II at PickYourTrail (Sep 2024–Dec 2026), AI Developer at Agrya Finlabs (Dec 2026–now)" />
+</p>
 
-<!-- Streak -->
-<!-- <p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vignesh-jothi&theme=midnight-purple" alt="vignesh-jothi" /></p> -->
-<p align="center"><a href="https://streak-stats.demolab.com?user=vignesh-jothi&theme=transparent&hide_border=true" target="_blank">
-<img height=200  src="https://streak-stats.demolab.com?user=vignesh-jothi&theme=transparent&hide_border=true" alt="GitHub Streak" />
-</a></p>
+## Impact at PickYourTrail
 
-<!-- GitHub Extra Pins -->
-<!-- [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=vignesh-jothi&repo=willoffire)](https://github.com/anuraghazra/github-readme-stats) -->
+- ⚡ **6x faster CRM.** Cut the cost-sheet load time in Plato, our internal CRM, from 4.2s to 639ms, and made the dialer, dashboards and reports 3–4x faster.
+- 🤖 **More chats solved by AI.** Trippie, our AI pre-trip assistant, now resolves 60%+ of chats on its own, up from ~40% and peaking at 70.5%. I built its MCP agent architecture, the proactive call summaries and a sandboxed test environment.
+- 💬 **Real-time chat platform.** Built presence, read receipts and chat routing. It has carried 3B+ messages, handles 400 concurrent chats and ships as a mobile SDK.
+- 🎯 **Lead allocation engine.** Rule-based, real-time routing on Laravel queues, with capacity limits, language matching, an audit trail and a dry-run mode.
+- 🔁 **Vortex.** Git Flow release automation with Slack alerts and an MCP endpoint, so AI agents can run releases.
+- 📉 **40%+ faster APIs** through query optimisation and Redis caching. Pest tests guard the critical business logic.
 
+🏆 *Rookie of the Year* · *FY25 Go For Glory Award* · *June 2026 Champ* · #1 contributor across Plato CRM and Locker Room HRM
 
+## Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,redis,python,ts,js,react,nextjs,tailwind,nginx,linux,git,github&perline=14" alt="Tech stack" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/Model_Context_Protocol-000000?style=flat&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/LLM_Agents-0e75b6?style=flat" alt="LLM agents" />
+  <img src="https://img.shields.io/badge/Voice_Agents-0e75b6?style=flat" alt="Voice agents" />
+  <img src="https://img.shields.io/badge/REST_&_GraphQL-E10098?style=flat&logo=graphql&logoColor=white" alt="REST and GraphQL" />
+  <img src="https://img.shields.io/badge/Pest-FF4F8B?style=flat" alt="Pest" />
+</p>
+
+## Featured projects
+
+<p align="center">
+  <a href="https://github.com/Vignesh-Jothi/ask-your-books"><img src="./assets/project-ask-your-books.svg" width="49%" alt="Ask Your Books: Ask plain-English questions about accounting data and get guarded, read-only answers. 100% on its own eval." /></a>
+  <a href="https://github.com/Vignesh-Jothi/task-manager-dasktop"><img src="./assets/project-task-manager-dasktop.svg" width="49%" alt="Tasktronaut: Local-first desktop task manager with GitHub backup, Jira sync and email reports." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Vignesh-Jothi/TaskFlow"><img src="./assets/project-TaskFlow.svg" width="49%" alt="TaskFlow: A Jira-like task board with filters, priorities and status tracking." /></a>
+  <a href="https://github.com/Vignesh-Jothi/dev-work-space"><img src="./assets/project-dev-work-space.svg" width="49%" alt="DevLab: My daily workspace for DSA practice, system-design notes and AI-agent context files." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Vignesh-Jothi/laravel-blog-using-jetstream"><img src="./assets/project-laravel-blog-using-jetstream.svg" width="49%" alt="Laravel Blog: Blog CMS with real-time features and an admin panel." /></a>
+  <a href="https://github.com/Vignesh-Jothi/concepts-of-oops"><img src="./assets/project-concepts-of-oops.svg" width="49%" alt="Concepts of OOP: Object-oriented programming and design patterns in PHP, from beginner to advanced." /></a>
+</p>
+
+## GitHub at a glance
+
+<p align="center">
+  <img src="./assets/heatmap.svg" alt="Contribution heatmap" />
+</p>
+<p align="center">
+  <img src="./assets/stats.svg" width="49%" alt="GitHub stats" />
+  <img src="./assets/languages.svg" width="49%" alt="Most used languages" />
+</p>
+<p align="center">
+  <img height="180" src="https://streak-stats.demolab.com?user=vignesh-jothi&background=0f1e3d&border=2a4475&ring=ffcf6b&fire=e0452f&currStreakNum=e8f1ff&sideNums=e8f1ff&currStreakLabel=ffcf6b&sideLabels=ffcf6b&dates=8fa6c9&stroke=2a4475&border_radius=10" alt="GitHub streak" />
+</p>
+
+## Let's connect
+
+If you're building AI agents or backend systems that need careful architecture and dependable operations, I'm open to working together.
+
+⚡ **Fun fact:** Everything we seek already exists in our world; we just want to *re-search* it.
