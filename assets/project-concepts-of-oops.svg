@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="172" viewBox="0 0 410 172" role="img" aria-label="Concepts of OOP">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f1e3d"/><stop offset="1" stop-color="#16294f"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="409" height="171" rx="10" fill="url(#bg)" stroke="#2a4475"/>
+<rect x="24" y="22" width="6" height="20" rx="1" fill="#e0452f"/>
+<text x="40" y="38" fill="#ffcf6b" font-family="'Avenir Next','Futura','Trebuchet MS',sans-serif" font-size="18" font-weight="700">Concepts of OOP</text>
+<text x="24" y="72" fill="#8fa6c9" font-family="'Avenir Next','Futura','Trebuchet MS',sans-serif" font-size="14">Object-oriented programming and design patterns in</text><text x="24" y="92" fill="#8fa6c9" font-family="'Avenir Next','Futura','Trebuchet MS',sans-serif" font-size="14">PHP, from beginner to advanced.</text><rect x="24" y="128" width="40" height="24" rx="12" fill="#1d3766"/><text x="44" y="145" fill="#e8f1ff" font-family="'Avenir Next','Futura','Trebuchet MS',sans-serif" font-size="12" text-anchor="middle">PHP</text><rect x="71.8" y="128" width="119" height="24" rx="12" fill="#1d3766"/><text x="131" y="145" fill="#e8f1ff" font-family="'Avenir Next','Futura','Trebuchet MS',sans-serif" font-size="12" text-anchor="middle">Design patterns</text>
+</svg>

@@ -1,9 +1,8 @@
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=Vignesh-Jothi&theme=github-dark&style=aura" alt="Vignesh J — GitHub profile" />
+  <img src="./assets/anime-banner.svg" width="100%" alt="Vignesh J — AI Engineer, LLM Agents and Backend Systems" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Vignesh</h1>
-<p align="center"><b>AI Engineer · LLM Agents & Backend Systems</b><br/>Software Developer at <a href="https://pickyourtrail.com">PickYourTrail</a> · Chennai, India</p>
+<p align="center">Hi 👋, I'm Vignesh, an AI Developer at Agrya Finlabs · Chennai, India</p>
 
 <p align="center">
   <a href="https://vignesh-jothi.github.io/portfolio-nxt/"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -21,9 +20,15 @@
 
 I have 3 years of experience building **LLM agents and the production backends they run on**.
 
-At PickYourTrail I build AI voice and chat agents with the **OpenAI API and Model Context Protocol (MCP)**. They run on **Laravel, PHP, MySQL and Redis** services that serve **400+ daily active users** across the CX, Finance, Sales, Product and Visa teams.
+At PickYourTrail I built AI voice and chat agents with the **OpenAI API and Model Context Protocol (MCP)**. They ran on **Laravel, PHP, MySQL and Redis** services that served **400+ daily active users** across the CX, Finance, Sales, Product and Visa teams.
 
-## Impact at work
+## Journey
+
+<p align="center">
+  <img src="./assets/journey.svg" alt="Journey: B.Sc. Computer Science at Dr. Ambedkar Government Arts College (2020–2023), Associate Developer at True Tracking (Oct 2023–Sep 2024), SDE II at PickYourTrail (Sep 2024–Dec 2026), AI Developer at Agrya Finlabs (Dec 2026–now)" />
+</p>
+
+## Impact at PickYourTrail
 
 - ⚡ **6x faster CRM.** Cut the cost-sheet load time in Plato, our internal CRM, from 4.2s to 639ms, and made the dialer, dashboards and reports 3–4x faster.
 - 🤖 **More chats solved by AI.** Trippie, our AI pre-trip assistant, now resolves 60%+ of chats on its own, up from ~40% and peaking at 70.5%. I built its MCP agent architecture, the proactive call summaries and a sandboxed test environment.
@@ -50,28 +55,30 @@ At PickYourTrail I build AI voice and chat agents with the **OpenAI API and Mode
 
 ## Featured projects
 
-| Project | What it is | Built with |
-|---|---|---|
-| [ask-your-books](https://github.com/Vignesh-Jothi/ask-your-books) | Ask plain-English questions about multi-tenant accounting data and get guarded, read-only answers. 100% accuracy on its own 60-turn eval. | Python, LLMs, SQLite |
-| [Tasktronaut](https://github.com/Vignesh-Jothi/task-manager-dasktop) | Local-first desktop task manager with GitHub backup, Jira sync and email reports | TypeScript |
-| [TaskFlow](https://github.com/Vignesh-Jothi/TaskFlow) | Jira-like task management app | Next.js 15, Jotai, Zod |
-| [DevLab](https://github.com/Vignesh-Jothi/dev-work-space) | Personal workspace for DSA practice, system-design notes and AI-agent context files | React, Vite, Tailwind |
-| [laravel-blog-using-jetstream](https://github.com/Vignesh-Jothi/laravel-blog-using-jetstream) | Blog CMS with real-time features | Laravel, Filament, Livewire |
-| [concepts-of-oops](https://github.com/Vignesh-Jothi/concepts-of-oops) | OOP and design patterns in PHP, from beginner to advanced | PHP |
+<p align="center">
+  <a href="https://github.com/Vignesh-Jothi/ask-your-books"><img src="./assets/project-ask-your-books.svg" width="49%" alt="Ask Your Books: Ask plain-English questions about accounting data and get guarded, read-only answers. 100% on its own eval." /></a>
+  <a href="https://github.com/Vignesh-Jothi/task-manager-dasktop"><img src="./assets/project-task-manager-dasktop.svg" width="49%" alt="Tasktronaut: Local-first desktop task manager with GitHub backup, Jira sync and email reports." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Vignesh-Jothi/TaskFlow"><img src="./assets/project-TaskFlow.svg" width="49%" alt="TaskFlow: A Jira-like task board with filters, priorities and status tracking." /></a>
+  <a href="https://github.com/Vignesh-Jothi/dev-work-space"><img src="./assets/project-dev-work-space.svg" width="49%" alt="DevLab: My daily workspace for DSA practice, system-design notes and AI-agent context files." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Vignesh-Jothi/laravel-blog-using-jetstream"><img src="./assets/project-laravel-blog-using-jetstream.svg" width="49%" alt="Laravel Blog: Blog CMS with real-time features and an admin panel." /></a>
+  <a href="https://github.com/Vignesh-Jothi/concepts-of-oops"><img src="./assets/project-concepts-of-oops.svg" width="49%" alt="Concepts of OOP: Object-oriented programming and design patterns in PHP, from beginner to advanced." /></a>
+</p>
 
 ## GitHub at a glance
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=Vignesh-Jothi&theme=github-dark&style=aura" alt="GitHub stats" />
+  <img src="./assets/heatmap.svg" alt="Contribution heatmap" />
 </p>
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=Vignesh-Jothi&theme=github-dark&style=aura" alt="Contribution heatmap" />
+  <img src="./assets/stats.svg" width="49%" alt="GitHub stats" />
+  <img src="./assets/languages.svg" width="49%" alt="Most used languages" />
 </p>
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=Vignesh-Jothi&theme=github-dark&style=aura" alt="Language stack" />
-</p>
-<p align="center">
-  <img height="180" src="https://streak-stats.demolab.com?user=vignesh-jothi&theme=transparent&hide_border=true" alt="GitHub streak" />
+  <img height="180" src="https://streak-stats.demolab.com?user=vignesh-jothi&background=0f1e3d&border=2a4475&ring=ffcf6b&fire=e0452f&currStreakNum=e8f1ff&sideNums=e8f1ff&currStreakLabel=ffcf6b&sideLabels=ffcf6b&dates=8fa6c9&stroke=2a4475&border_radius=10" alt="GitHub streak" />
 </p>
 
 ## Let's connect
